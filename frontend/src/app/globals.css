@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    background-color: #030712;
+    color: #f9fafb;
+    font-family: ui-monospace, 'Cascadia Code', 'Source Code Pro', Menlo, Consolas, monospace;
+  }
+  ::-webkit-scrollbar {
+    width: 4px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #111827;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #374151;
+    border-radius: 2px;
+  }
+}
+
+@layer components {
+  .price-card {
+    @apply bg-gray-900 border border-gray-800 rounded-xl p-4 cursor-pointer
+           transition-all duration-150 hover:border-gray-600 hover:bg-gray-800/80;
+  }
+
+  .stats-bar {
+    @apply flex items-center gap-6 bg-gray-900 border border-gray-800 rounded-xl px-5 py-3;
+  }
+}

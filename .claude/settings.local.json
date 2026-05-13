@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(go mod:*)",
+      "Bash(go get:*)",
+      "Bash(go build:*)",
+      "Bash(npm install:*)",
+      "Bash(npx tsc:*)",
+      "Bash(curl -s http://localhost:8080/api/prices)",
+      "Bash(redis-cli keys:*)",
+      "Bash(redis-cli get:*)",
+      "Bash(go version:*)",
+      "Bash(redis-cli ping:*)",
+      "Bash(kill %2)",
+      "Bash(curl -v --max-time 5 \"https://stream.binance.com:9443/ws/btcusdt@ticker\")",
+      "Bash(curl -v --max-time 8 --socks5 127.0.0.1:7891 \"https://stream.binance.com:9443/ws/btcusdt@ticker\")",
+      "Bash(for host:*)",
+      "Bash(do echo:*)",
+      "Bash(curl -v --max-time 8 --socks5 127.0.0.1:7891 --http1.1 -H \"Upgrade: websocket\" -H \"Connection: Upgrade\" -H \"Sec-WebSocket-Key: dGhlIHNhbXBsZSBub25jZQ==\" -H \"Sec-WebSocket-Version: 13\" \"https://data-stream.binance.vision/ws/btcusdt@ticker\")",
+      "Bash(curl -v --max-time 6 --socks5 127.0.0.1:7891 --http1.1 -H \"Upgrade: websocket\" -H \"Connection: Upgrade\" -H \"Sec-WebSocket-Key: dGhlIHNhbXBsZSBub25jZQ==\" -H \"Sec-WebSocket-Version: 13\" \"https://data-stream.binance.vision/stream?streams=btcusdt@ticker\")"
+    ]
+  }
+}
